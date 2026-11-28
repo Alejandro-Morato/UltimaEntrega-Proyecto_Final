@@ -69,9 +69,9 @@ Dentro del edificio hay un **enemigo que patrulla** los pasillos. Si te detecta,
 
 ##  Instalación y ejecución
 
-1. Clona el repositorio:
+1. Descarga el zip del Drive:
    ```bash
-   git clone https://github.com/[usuario]/[repositorio].git
+https://drive.google.com/drive/folders/1nud2AlwO5Obq3PGz7hlmwcXfvleeL-fO?usp=drive_link
    ```
 2. Abre el archivo ejecutable 
 
