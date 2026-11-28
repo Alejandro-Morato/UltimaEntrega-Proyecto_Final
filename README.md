@@ -7,8 +7,8 @@ Videojuego de entrega de paquetes con tintes de terror, desarrollado en **Unity*
 | Integrante | Rol |
 |---|---|
 | Simón Alejandro Martínez Morato | [Programación / Diseño de niveles] |
-| Dariana Lizbeth Pérez Peña | [Rol] |
-| Ezequiel Abraham Banda Limón | [Rol] |
+| Dariana Lizbeth Pérez Peña | [Programación / Diseño de niveles]  |
+| Ezequiel Abraham Banda Limón | [Sonido y efectos] |
 
 ## ¿De qué trata?
 
